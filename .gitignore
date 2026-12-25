@@ -1,0 +1,16 @@
+# 数据集、训练输出与模型大文件（切勿上传）
+raw_data/
+datasets/
+runs/
+deploy/
+*.pt
+*.onnx
+*.engine
+*.whl
+
+# IDE、缓存与临时测试脚本
+.idea/
+__pycache__/
+*.pyc
+*.log
+测试.py

@@ -1,0 +1,11 @@
+torch==2.5.1
+torchvision==0.20.1
+ultralytics>=8.3.0
+opencv-python
+numpy
+tqdm
+onnx
+onnxruntime-gpu
+tensorrt-cu12==10.7.0
+gradio
+modelscope
